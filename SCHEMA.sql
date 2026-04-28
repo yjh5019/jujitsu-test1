@@ -101,6 +101,7 @@ create table billing_keys (
   gym_id        uuid references gyms(id) not null,
   member_id     uuid references members(id) not null,
   billing_key   text not null,
+  customer_key  text not null,
   card_company  text,
   card_number   text,
   is_active     boolean default true,
